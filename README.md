@@ -1,0 +1,20 @@
+# Les packs de Helm
+
+Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, télécharge tout seul. **Rien à prendre à la main** : coche-les dans l'installeur ou dans les réglages de Helm.
+
+| Pack | Ce qu'il y a dedans |
+|---|---|
+| [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | Les épisodes de la radio de Helm, « la radio qui tourne en rond » |
+| [**Les phrases d'Iris**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | Les phrases de l'assistante et des stations, déjà enregistrées |
+
+## Fait avec une IA
+
+- **Les voix** sont des voix de synthèse, inventées pour Helm avec Qwen3-TTS. Ce ne sont pas celles de vraies personnes, et aucune n'imite quelqu'un.
+- **La musique** est composée avec ACE-Step 1.5.
+- **Les textes** sont écrits pour Helm, avec l'aide de Claude, l'IA d'Anthropic.
+
+## Droits
+
+© 2026 Deadspyer, tous droits réservés. Tu peux écouter ces fichiers dans Helm, gratuitement. Les republier ou les réutiliser ailleurs demande l'accord de l'auteur.
+
+Helm est un projet de fan, gratuit et indépendant. Il n'est ni approuvé ni soutenu par Roberts Space Industries ou Cloud Imperium Games.
