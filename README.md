@@ -1,5 +1,9 @@
 # Les packs de Helm
 
+> This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content on this site not authored by its host or users are property of their respective owners. Official site: [robertsspaceindustries.com](https://robertsspaceindustries.com)
+>
+> This is a work of fan fiction. All characters, places, events, ships, and ship designs, and other content originating from Star Citizen, Squadron 42, or other content produced or created by its publishers or developers, are the property of Cloud Imperium Rights LLC and Cloud Imperium Rights Limited.
+
 Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, télécharge tout seul. **Rien à prendre à la main** : coche-les dans l'installeur ou dans les réglages de Helm.
 
 | Pack | Ce qu'il y a dedans |
