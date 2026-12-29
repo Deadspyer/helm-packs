@@ -18,3 +18,5 @@ Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, téléc
 © 2026 Deadspyer, tous droits réservés. Tu peux écouter ces fichiers dans Helm, gratuitement. Les republier ou les réutiliser ailleurs demande l'accord de l'auteur.
 
 Helm est un projet de fan, gratuit et indépendant. Il n'est ni approuvé ni soutenu par Roberts Space Industries ou Cloud Imperium Games.
+
+*This is an unofficial Fansite. Star Citizen, its images and its names: © 2012-2026 Cloud Imperium Rights LLC and Cloud Imperium Rights Ltd.*
