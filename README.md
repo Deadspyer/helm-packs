@@ -4,12 +4,21 @@
 >
 > This is a work of fan fiction. All characters, places, events, ships, and ship designs, and other content originating from Star Citizen, Squadron 42, or other content produced or created by its publishers or developers, are the property of Cloud Imperium Rights LLC and Cloud Imperium Rights Limited.
 
-Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, télécharge tout seul. **Rien à prendre à la main** : coche-les dans l'installeur ou dans les réglages de Helm.
+Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, télécharge tout seul. **Rien à prendre à la main** : coche-les dans l'installeur ou dans les réglages de Helm. Chaque pack existe **en français et en anglais** : Helm prend celui de ta langue.
 
-| Pack | Ce qu'il y a dedans |
-|---|---|
-| [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | Les épisodes de la radio de Helm, « la radio qui tourne en rond » |
-| [**Les phrases d'Iris**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | Les phrases de l'assistante et des stations, déjà enregistrées |
+| Pack | Ce qu'il y a dedans | Français | Anglais |
+|---|---|---|---|
+| [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | Les épisodes de la radio de Helm, « la radio qui tourne en rond » | 169 épisodes | 169 épisodes |
+| [**Les phrases d'Iris**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | Les phrases de l'assistante et des stations, déjà enregistrées | 11 046 phrases | 11 645 phrases |
+
+## In English
+
+These are the files that **Helm**, a touch dashboard for Star Citizen, downloads by itself. **Nothing to grab by hand**: tick them in the installer or in Helm's settings. Each pack comes **in French and in English**: Helm takes the one in your language.
+
+| Pack | What's inside | French | English |
+|---|---|---|---|
+| [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | The episodes of Helm's radio, “the radio that goes round in circles” | 169 episodes | 169 episodes |
+| [**Iris's lines**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | The lines of the assistant and the stations, already recorded | 11,046 lines | 11,645 lines |
 
 ## Fait avec une IA
 
