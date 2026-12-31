@@ -9,7 +9,7 @@ Les fichiers que **Helm**, un tableau de bord tactile pour Star Citizen, téléc
 | Pack | Ce qu'il y a dedans | Français | Anglais |
 |---|---|---|---|
 | [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | Les épisodes de la radio de Helm, « la radio qui tourne en rond » | 169 épisodes | 169 épisodes |
-| [**Les phrases d'Iris**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | Les phrases de l'assistante et des stations, déjà enregistrées | 11 046 phrases | 11 645 phrases |
+| [**Les phrases d'Iris**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | Les phrases de l'assistante et des stations, déjà enregistrées | 19 893 phrases | 19 866 phrases |
 
 ## In English
 
@@ -18,7 +18,7 @@ These are the files that **Helm**, a touch dashboard for Star Citizen, downloads
 | Pack | What's inside | French | English |
 |---|---|---|---|
 | [**Fréquence Orbite**](https://github.com/Deadspyer/helm-packs/releases/tag/radio) | The episodes of Helm's radio, “the radio that goes round in circles” | 169 episodes | 169 episodes |
-| [**Iris's lines**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | The lines of the assistant and the stations, already recorded | 11,046 lines | 11,645 lines |
+| [**Iris's lines**](https://github.com/Deadspyer/helm-packs/releases/tag/phrases) | The lines of the assistant and the stations, already recorded | 19,893 lines | 19,866 lines |
 
 ## Fait avec une IA
 
